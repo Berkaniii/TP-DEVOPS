@@ -1,0 +1,4 @@
+[2026-11-26 10:22:21] SUCCÈS : Sauvegarde créée dans '../backups/backup_2026-11-26_10-22-21'
+[2026-11-26 10:44:14] ERREUR : Le dossier source '/sss' n'existe pas !
+[2026-11-26 10:44:37] ERREUR : Le dossier source '/docs' n'existe pas !
+[2026-12-10 09:05:32] SUCCÈS : '../.git' sauvegardé dans '../backups/backup_2026-12-10_09-05-30'
